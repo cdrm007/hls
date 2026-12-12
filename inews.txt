@@ -1,1 +1,1 @@
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/ https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796978568-e5b9a147cc1a3f77b85010f1e39dbfd4-0-195ddc2b5fef3ea5398804df8498131f
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/ https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1797064900-38133eb5b453630126a47d83f9f2bcea-0-b0d2060a1324a3f9d91f99b8556f93b3
