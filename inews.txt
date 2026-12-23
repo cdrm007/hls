@@ -1,1 +1,1 @@
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/ https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798002265~hmac=ad492890a3ee3d2c253fea23b72cf25fbf55d93dd14b6f183d2047072e8fe57f
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/ https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798040521~hmac=8b6f36cdbdb352bcd413cd35f4100e6e4430217186ef1a47230a037841fcb87b
